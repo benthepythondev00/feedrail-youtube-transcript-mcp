@@ -1,0 +1,31 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "fetch_youtube_transcript",
+    "arguments": {
+      "records": [
+        {
+          "id": "YOUT-101",
+          "vertical": "agency_seo_ops",
+          "amount_usd": 490.0,
+          "status": "verified"
+        },
+        {
+          "id": "YOUT-102",
+          "vertical": "agency_seo_ops",
+          "amount_usd": 725.0,
+          "status": "flagged"
+        },
+        {
+          "id": "YOUT-101",
+          "vertical": "agency_seo_ops",
+          "amount_usd": 490.0,
+          "status": "verified"
+        }
+      ],
+      "key_field": "id"
+    }
+  }
+}

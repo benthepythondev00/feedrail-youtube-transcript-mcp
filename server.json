@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/feedrail-youtube-transcript-mcp",
+  "title": "YouTube Transcript MCP & Automation Starter Pack",
+  "description": "YouTube Transcript MCP: fetch_youtube_transcript, normalize_records, export_csv_diff.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/feedrail-youtube-transcript-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://getfeedrail.com/store/packs/youtube-transcript-mcp-pack",
+  "version": "1.0.0",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "glamaUrl": "https://glama.ai/mcp/servers/benthepythondev00/feedrail-youtube-transcript-mcp",
+      "license": "MIT",
+      "tools": [
+        {
+          "name": "fetch_youtube_transcript",
+          "description": "Filter, deduplicate and total numeric fields in supplied youtube transcript snapshot records offline."
+        },
+        {
+          "name": "normalize_records",
+          "description": "Normalize, deduplicate and total numeric fields of record snapshots by key field."
+        },
+        {
+          "name": "export_csv_diff",
+          "description": "Diff previous and current snapshots by key field; return added, removed and changed rows as CSV."
+        }
+      ]
+    }
+  }
+}

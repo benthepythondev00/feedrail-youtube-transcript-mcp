@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "feedrail-youtube-transcript-mcp": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/feedrail-youtube-transcript-mcp/mcp_server.py"
+      ]
+    }
+  }
+}
